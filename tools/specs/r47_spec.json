@@ -1,0 +1,118 @@
+{
+ "bpm": 90,
+ "seed": 11,
+ "accents": [
+  1,
+  4
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/uploads/NOA_reels/raw/IMG_4718-2.MOV",
+   "ss": 0.5,
+   "dur": 3.6,
+   "z": 1.35,
+   "cx": 0.58,
+   "cy": 0.62
+  },
+  {
+   "f": "/mnt/user-data/uploads/NOA_reels/raw/IMG_4718-3.MOV",
+   "ss": 0.2,
+   "dur": 2.2,
+   "z": 1.35,
+   "cx": 0.6,
+   "cy": 0.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/NOA_reels/raw/IMG_4718-1.MOV",
+   "ss": 0.0,
+   "dur": 1.8,
+   "z": 1.35,
+   "cx": 0.6,
+   "cy": 0.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/NOA_reels/raw/IMG_4851-1.MOV",
+   "ss": 0.2,
+   "dur": 3.6,
+   "z": 1.3,
+   "cx": 0.47,
+   "cy": 0.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/NOA_reels/raw/IMG_4851-1.MOV",
+   "ss": 3.9,
+   "dur": 2.9,
+   "z": 1.3,
+   "cx": 0.47,
+   "cy": 0.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/NOA_reels/raw/IMG_4718-2.MOV",
+   "ss": 4.1,
+   "dur": 0.45,
+   "z": 1.35,
+   "cx": 0.58,
+   "cy": 0.62,
+   "freeze": 2.3
+  }
+ ],
+ "ov": [
+  {
+   "type": "card",
+   "t0": 0,
+   "t1": 3.6,
+   "y": 1110,
+   "label": "Inner thigh check",
+   "title": "Inner thighs",
+   "body": "*5* *muscles* most workouts skip. *Soft* inside the leg, and less *support* for the pelvis with every step.",
+   "line": true
+  },
+  {
+   "type": "pill",
+   "t0": 3.6,
+   "t1": 5.8,
+   "y": 1270,
+   "text": "Ball between the legs. *Squeeze.*"
+  },
+  {
+   "type": "pill",
+   "t0": 5.8,
+   "t1": 7.6,
+   "y": 1270,
+   "text": "Hold it. Arms *long.* Breathe."
+  },
+  {
+   "type": "pill",
+   "t0": 7.6,
+   "t1": 11.2,
+   "y": 1270,
+   "text": "Open, close: *inner* *thighs* work."
+  },
+  {
+   "type": "card",
+   "t0": 11.2,
+   "t1": 14.1,
+   "y": 150,
+   "label": "Why music",
+   "body": "Music you love makes the brain release *dopamine*, even before the best part comes.",
+   "source": "Salimpoor et al., Nature Neuroscience, 2011"
+  },
+  {
+   "type": "card",
+   "t0": 14.1,
+   "t1": 16.85,
+   "y": 150,
+   "label": "Sync Body Method",
+   "title": "One whole-body flow.",
+   "title_size": 70,
+   "body": "Not a spot fix. A pleasure, like *meditation*."
+  },
+  {
+   "type": "pill",
+   "t0": 14.1,
+   "t1": 16.85,
+   "y": 1270,
+   "text": "First lesson free. *Link in profile.*"
+  }
+ ]
+}
