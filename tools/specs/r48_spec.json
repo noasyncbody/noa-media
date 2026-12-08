@@ -1,0 +1,110 @@
+{
+ "bpm": 84,
+ "seed": 23,
+ "accents": [
+  1,
+  4
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/76acb4e8-IMG_3933.mov",
+   "ss": 0.0,
+   "dur": 2.85,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "freeze": 0.75
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/98d09f87-IMG_3979.mov",
+   "ss": 3.0,
+   "dur": 3.0,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.55
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/7b68808e-IMG_3977.mov",
+   "ss": 1.0,
+   "dur": 2.8,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.55
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/042b5881-IMG_3978.mov",
+   "ss": 1.5,
+   "dur": 2.2,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.55
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/ed036be6-IMG_3975.mov",
+   "ss": 0.6,
+   "dur": 3.0,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/70be3e36-IMG_3974.mov",
+   "ss": 2.5,
+   "dur": 2.8,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.5
+  }
+ ],
+ "ov": [
+  {
+   "type": "card",
+   "t0": 0,
+   "t1": 3.6,
+   "y": 120,
+   "label": "Back check",
+   "title": "Sitting all day?",
+   "body": "The spine folds into the chair: a *rounded* silhouette and a *sore* lower back. *619* *million* people had low back pain in 2020.",
+   "source": "GBD 2021 Low Back Pain Collaborators, Lancet Rheumatology, 2023",
+   "line": false
+  },
+  {
+   "type": "pill",
+   "t0": 3.6,
+   "t1": 6.6,
+   "y": 1270,
+   "text": "Fold, then roll up *one* *vertebra* at a time."
+  },
+  {
+   "type": "pill",
+   "t0": 6.6,
+   "t1": 9.4,
+   "y": 1270,
+   "text": "Open the hip flexors that *sitting* *shortens.*"
+  },
+  {
+   "type": "pill",
+   "t0": 9.4,
+   "t1": 11.6,
+   "y": 1270,
+   "text": "One long line, from heel to *crown.*"
+  },
+  {
+   "type": "card",
+   "t0": 11.6,
+   "t1": 14.6,
+   "y": 1060,
+   "label": "Sync Body Method",
+   "title": "One song for your back.",
+   "title_size": 70,
+   "body": "The whole body aligns, so nothing gets worse elsewhere. A pleasure, like *meditation.*"
+  },
+  {
+   "type": "pill",
+   "t0": 14.6,
+   "t1": 17.4,
+   "y": 1270,
+   "text": "First lesson free. *Link* *in* *profile.*"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"label": "Back check", "title": "Sitting all day?", "sub": "The spine folds into the chair. Unfold it in one slow flow, to music.", "dur": 5,
+ "cells": [
+  {"f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/76acb4e8-IMG_3933.mov", "ss": 0.0, "z": 1.2, "cx": 0.5, "cy": 0.55, "label": "Long spine"},
+  {"f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/98d09f87-IMG_3979.mov", "ss": 4.0, "z": 1.2, "cx": 0.5, "cy": 0.55, "label": "Roll up slowly"},
+  {"f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/7b68808e-IMG_3977.mov", "ss": 1.0, "z": 1.2, "cx": 0.45, "cy": 0.6, "label": "Open the hip flexors"},
+  {"f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/042b5881-IMG_3978.mov", "ss": 1.5, "z": 1.2, "cx": 0.45, "cy": 0.6, "label": "Heel to crown"}],
+ "fact_label": "The numbers", "fact": "*619* *million* people had low back pain in 2020, the top cause of disability worldwide.", "source": "GBD 2021 Low Back Pain Collaborators, Lancet Rheumatology, 2023"}

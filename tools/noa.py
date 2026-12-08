@@ -229,7 +229,10 @@ def cover(spec, out):
         c = s['crop']; ph = ph.crop((int(c[0]*ph.width), int(c[1]*ph.height), int(c[2]*ph.width), int(c[3]*ph.height)))
     pw = W; phh = int(ph.height * W / ph.width); ph = ph.resize((pw, phh), Image.LANCZOS)
     top = s.get('top', 1180); off = s.get('off', max(0, int(phh * s.get('fy', 0.3)) - top // 2))
-    off = min(max(0, off), max(0, phh - top)); im.paste(ph.crop((0, off, W, off + top)), (0, 0))
+    off = min(max(0, off), max(0, phh - top)); pt = s.get('pad_top', 0)
+    im.paste(ph.crop((0, off, W, off + top - pt)), (0, pt))
+    if pt:
+        im.paste(ph.crop((0, off, W, off + 8)).resize((W, pt)).filter(ImageFilter.GaussianBlur(20)), (0, 0))
     # fade photo into cream
     a = np.array(im).astype(float); fh = 280
     ramp = (np.linspace(0, 1, fh) ** 1.5)[:, None, None]
@@ -313,7 +316,7 @@ def collage(spec, out):
     fc = f"[{nm + 2}:v]format=gray,split={nm}" + ''.join(f'[mk{k}]' for k in range(nm)) + ';'
     for k, c in enumerate(s['cells']):
         tm = TM + ',' if is_hdr(c['f']) else ''; z = c.get('z', 1.0)
-        fc += (f"[{k + 1}:v]{tm}crop=w='ih*{cw}/{ch}/{z}':h='ih/{z}':x='max(0,min(iw-ow,iw*{c.get('cx', .5)}-ow/2))':"
+        fc += (f"[{k + 1}:v]{tm}crop=w='min(iw,ih*{cw}/{ch})/{z}':h='min(iw,ih*{cw}/{ch})/{z}*{ch}/{cw}':x='max(0,min(iw-ow,iw*{c.get('cx', .5)}-ow/2))':"
                f"y='max(0,min(ih-oh,ih*{c.get('cy', .5)}-oh/2))',scale={cw}:{ch},fps=30,"
                f"tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur},setpts=PTS-STARTPTS,format=rgba[c{k}];"
                f"[c{k}][mk{k}]alphamerge[m{k}];")
