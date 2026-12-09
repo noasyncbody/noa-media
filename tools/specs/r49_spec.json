@@ -1,0 +1,110 @@
+{
+ "bpm": 96,
+ "seed": 31,
+ "accents": [
+  1,
+  4
+ ],
+ "shots": [
+  {
+   "f": "/home/claude/w/r49/src/IMG_1396.mov",
+   "ss": 3.4,
+   "dur": 3.6,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "f": "/home/claude/w/r49/src/IMG_1409.mov",
+   "ss": 0.6,
+   "dur": 3.0,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "f": "/home/claude/w/r49/src/IMG_1412.mov",
+   "ss": 3.2,
+   "dur": 3.0,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "f": "/home/claude/w/r49/src/IMG_1397.mov",
+   "ss": 6.0,
+   "dur": 2.8,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "f": "/home/claude/w/r49/src/IMG_1400.mov",
+   "ss": 5.0,
+   "dur": 3.0,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "f": "/home/claude/w/r49/src/IMG_1405.mov",
+   "ss": 1.0,
+   "dur": 3.0,
+   "z": 1.05,
+   "cx": 0.5,
+   "cy": 0.55
+  }
+ ],
+ "ov": [
+  {
+   "type": "card",
+   "t0": 0,
+   "t1": 3.6,
+   "y": 110,
+   "label": "Core check",
+   "title": "Weak core?",
+   "body": "The belly *pushes* *forward* and the lower back takes the load. Crunches mostly train *1* of your *4* abdominal layers.",
+   "source": "Anatomy: Gray's Anatomy, 42nd ed., 2020"
+  },
+  {
+   "type": "pill",
+   "t0": 3.6,
+   "t1": 6.6,
+   "y": 1370,
+   "text": "Lean back, legs float: the *front* works."
+  },
+  {
+   "type": "pill",
+   "t0": 6.6,
+   "t1": 9.6,
+   "y": 1370,
+   "text": "Side plank, arm long: the *waist* works."
+  },
+  {
+   "type": "pill",
+   "t0": 9.6,
+   "t1": 12.4,
+   "y": 1370,
+   "text": "Ball between the knees, leg reaches: the *core* holds still."
+  },
+  {
+   "type": "card",
+   "t0": 12.4,
+   "t1": 15.4,
+   "y": 110,
+   "label": "Why the ball",
+   "body": "Focus on an object, not on your muscles, and the body learns movement *better*. A review of *40* studies.",
+   "source": "Chua, Wulf et al., Psychological Bulletin, 2021"
+  },
+  {
+   "type": "card",
+   "t0": 15.4,
+   "t1": 18.4,
+   "y": 1150,
+   "label": "Sync Body Method",
+   "title": "Side + front. No crunches.",
+   "title_size": 64,
+   "body": "One whole-body flow, to music. *First* *lesson* *free.*"
+  }
+ ]
+}

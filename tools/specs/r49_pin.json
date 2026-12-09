@@ -1,0 +1,7 @@
+{"label": "Core check", "title": "Weak core?", "sub": "Side + front, *no* *crunches*. One slow flow with a small ball, to music.", "dur": 5,
+ "cells": [
+  {"f": "/home/claude/w/r49/src/IMG_1396.mov", "ss": 3.4, "z": 1.25, "cx": 0.45, "cy": 0.65, "label": "Legs up, ball held"},
+  {"f": "/home/claude/w/r49/src/IMG_1409.mov", "ss": 0.6, "z": 1.25, "cx": 0.5, "cy": 0.6, "label": "Lean back, legs float"},
+  {"f": "/home/claude/w/r49/src/IMG_1412.mov", "ss": 3.2, "z": 1.25, "cx": 0.5, "cy": 0.6, "label": "Side plank"},
+  {"f": "/home/claude/w/r49/src/IMG_1400.mov", "ss": 5.0, "z": 1.25, "cx": 0.5, "cy": 0.65, "label": "Back over the ball"}],
+ "fact_label": "Anatomy", "fact": "Your belly has *4* muscle layers. Crunches mostly train *1* of them.", "source": "Gray's Anatomy, 42nd edition, 2020"}
