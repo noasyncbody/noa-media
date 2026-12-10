@@ -1,7 +1,7 @@
-{"label": "Neck check", "title": "Stiff neck?", "sub": "Shoulders down, neck long. One slow flow with a band, to music.", "dur": 5,
+{"label": "Neck check", "title": "Stiff neck?", "sub": "Shoulders down, neck long. One slow flow to music, no force.", "dur": 5,
  "cells": [
-  {"f": "/home/claude/w/r50/src/IMG_1414.mov", "ss": 4.5, "z": 1.5, "cx": 0.5, "cy": 0.42, "label": "Band overhead"},
-  {"f": "/home/claude/w/r50/src/IMG_1413.mov", "ss": 3.0, "z": 1.0, "cx": 0.5, "cy": 0.4, "label": "Shoulders slide down"},
-  {"f": "/home/claude/w/r50/src/IMG_1416.mov", "ss": 4.5, "z": 1.0, "cx": 0.5, "cy": 0.4, "label": "Open the chest"},
-  {"f": "/home/claude/w/r50/src/IMG_1418.mov", "ss": 1.5, "z": 1.0, "cx": 0.5, "cy": 0.4, "label": "Slow head tilt"}],
- "fact_label": "The numbers", "fact": "*203* *million* people had neck pain in 2020.", "source": "GBD 2021 Neck Pain Collaborators, Lancet Rheumatology, 2024"}
+  {"f": "/home/claude/w/r50/src/IMG_1418.mov", "ss": 1.2, "z": 1.0, "cx": 0.5, "cy": 0.38, "label": "Slow head tilt"},
+  {"f": "/home/claude/w/r50/src/IMG_1421.mov", "ss": 7.0, "z": 1.0, "cx": 0.5, "cy": 0.4, "label": "Shoulder circles"},
+  {"f": "/home/claude/w/r50/src/IMG_1422.mov", "ss": 5.6, "z": 1.0, "cx": 0.5, "cy": 0.4, "label": "Head rolls back"},
+  {"f": "/home/claude/w/r50/src/IMG_1418.mov", "ss": 7.6, "z": 1.0, "cx": 0.5, "cy": 0.38, "label": "Reach up, neck long"}],
+ "fact_label": "Why music", "fact": "104 controlled trials: music lowers *stress* in body and mind.", "source": "de Witte et al., Health Psychology Review, 2020"}

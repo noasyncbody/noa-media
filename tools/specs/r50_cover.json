@@ -1,5 +1,1 @@
-{"photo": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a1f547ec-IMG_6940.jpeg", "crop": [0.05, 0.08, 0.95, 0.85], "top": 1120,
- "label": "Neck check", "title": "Stiff neck?",
- "sub": "Shoulders creep up, the neck *shortens*, headaches follow.",
- "chips": ["Neck", "Shoulders", "Headaches"],
- "line": "Let the neck get *long* again.", "badge": ["203M", "NECK PAIN"]}
+{"photo": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a1f547ec-IMG_6940.jpeg", "crop": [0.05, 0.08, 0.95, 0.85], "top": 1120, "label": "Neck check", "title": "Stiff neck?", "sub": "Shoulders creep up to the ears, the neck *shortens*, the face looks *tired*.", "chips": ["Neck", "Shoulders", "Tired face"], "line": "Let the neck get *long* again."}

@@ -1,122 +1,19 @@
-{
- "bpm": 80,
- "seed": 41,
- "accents": [
-  1,
-  5
- ],
+{"bpm": 80, "seed": 12, "key": 62, "accents": [1, 5],
  "shots": [
-  {
-   "f": "/home/claude/w/r50/src/IMG_1414.mov",
-   "ss": 4.5,
-   "dur": 3.6,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  },
-  {
-   "f": "/home/claude/w/r50/src/IMG_1413.mov",
-   "ss": 3.0,
-   "dur": 3.0,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  },
-  {
-   "f": "/home/claude/w/r50/src/IMG_1416.mov",
-   "ss": 4.5,
-   "dur": 3.0,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  },
-  {
-   "f": "/home/claude/w/r50/src/IMG_1417.mov",
-   "ss": 2.6,
-   "dur": 2.6,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  },
-  {
-   "f": "/home/claude/w/r50/src/IMG_1418.mov",
-   "ss": 1.5,
-   "dur": 2.8,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  },
-  {
-   "f": "/home/claude/w/r50/src/IMG_1414.mov",
-   "ss": 15.0,
-   "dur": 3.0,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  },
-  {
-   "f": "/home/claude/w/r50/src/IMG_1421.mov",
-   "ss": 9.0,
-   "dur": 2.8,
-   "z": 1.0,
-   "cx": 0.5,
-   "cy": 0.5
-  }
+  {"f": "/home/claude/w/r50/src/IMG_1418.mov", "ss": 1.2, "dur": 3.6, "z": 1.0, "cx": 0.5, "cy": 0.5},
+  {"f": "/home/claude/w/r50/src/IMG_1418.mov", "ss": 4.8, "dur": 2.6, "z": 1.0, "cx": 0.5, "cy": 0.5},
+  {"f": "/home/claude/w/r50/src/IMG_1421.mov", "ss": 7.0, "dur": 3.4, "z": 1.0, "cx": 0.5, "cy": 0.5},
+  {"f": "/home/claude/w/r50/src/IMG_1422.mov", "ss": 5.6, "dur": 2.8, "z": 1.0, "cx": 0.5, "cy": 0.5},
+  {"f": "/home/claude/w/r50/src/IMG_1418.mov", "ss": 7.6, "dur": 2.8, "z": 1.0, "cx": 0.5, "cy": 0.5},
+  {"f": "/home/claude/w/r50/src/IMG_1419.mov", "ss": 5.0, "dur": 3.0, "z": 1.0, "cx": 0.5, "cy": 0.5},
+  {"f": "/home/claude/w/r50/src/IMG_1421.mov", "ss": 1.5, "dur": 2.8, "z": 1.0, "cx": 0.5, "cy": 0.5}
  ],
  "ov": [
-  {
-   "type": "card",
-   "t0": 0,
-   "t1": 3.6,
-   "y": 1040,
-   "label": "Neck check",
-   "title": "Stiff neck?",
-   "body": "Shoulders creep up to the ears, the neck *shortens*, headaches follow. *203* *million* people had neck pain in 2020.",
-   "source": "GBD 2021 Neck Pain Collaborators, Lancet Rheumatology, 2024"
-  },
-  {
-   "type": "pill",
-   "t0": 3.6,
-   "t1": 6.6,
-   "y": 1390,
-   "text": "Band overhead: shoulders *slide* *down.*"
-  },
-  {
-   "type": "pill",
-   "t0": 6.6,
-   "t1": 9.6,
-   "y": 1390,
-   "text": "Behind the back: the chest *opens.*"
-  },
-  {
-   "type": "pill",
-   "t0": 9.6,
-   "t1": 12.2,
-   "y": 1390,
-   "text": "Side reach, one long line to the *fingertips.*"
-  },
-  {
-   "type": "pill",
-   "t0": 12.2,
-   "t1": 15.0,
-   "y": 1390,
-   "text": "Slow head tilt: the neck gets *long* again."
-  },
-  {
-   "type": "card",
-   "t0": 15.0,
-   "t1": 18.0,
-   "y": 1040,
-   "label": "Why music",
-   "body": "104 controlled trials: music lowers *stress* in body and mind. Calm muscles let go.",
-   "source": "de Witte et al., Health Psychology Review, 2020"
-  },
-  {
-   "type": "pill",
-   "t0": 18.0,
-   "t1": 20.8,
-   "y": 1390,
-   "text": "One whole-body flow. *First* *lesson* *free.*"
-  }
- ]
-}
+  {"type": "card", "t0": 0, "t1": 3.6, "y": 1110, "label": "Neck check", "title": "Stiff neck?", "body": "Shoulders creep up to the ears, the neck *shortens*, the face looks *tired*."},
+  {"type": "pill", "t0": 3.6, "t1": 6.2, "y": 1390, "text": "Hand on the head, a *slow* tilt."},
+  {"type": "pill", "t0": 6.2, "t1": 9.6, "y": 1390, "text": "Shoulder circles: *down* and *back*."},
+  {"type": "pill", "t0": 9.6, "t1": 12.4, "y": 1390, "text": "Head rolls back, *no* *force*."},
+  {"type": "pill", "t0": 12.4, "t1": 15.2, "y": 1390, "text": "Reach up: the neck gets *long* again."},
+  {"type": "card", "t0": 15.2, "t1": 18.2, "y": 1110, "label": "Why music", "body": "104 controlled trials: music lowers *stress* in body and mind. Calm muscles let go.", "source": "de Witte et al., Health Psychology Review, 2020"},
+  {"type": "pill", "t0": 18.2, "t1": 21.0, "y": 1390, "text": "One whole-body flow. *First* *lesson* *free.*"}
+ ]}

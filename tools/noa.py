@@ -211,7 +211,15 @@ def reel(spec, out):
         fade = (f"fade=t=in:st={o['t0']}:d=0.25:alpha=1," if o['t0'] > 0 else '') + f"fade=t=out:st={o['t1'] - 0.25}:d=0.25:alpha=1"
         fc += f"[{j + 1}:v]format=rgba,{fade}[f{j}];[{last}][f{j}]overlay=0:0:enable='between(t,{o['t0']},{o['t1']})'[x{j}];"
         last = f'x{j}'
-    music(f'{wd}/m.wav', total, sp.get('bpm', 92), [cuts[k] for k in sp.get('accents', [])], sp.get('seed', 7))
+    acc = [cuts[k] for k in sp.get('accents', [])]
+    if sp.get('music_file'):   # a real track (e.g. Pixabay / YouTube Audio Library), trimmed + faded
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', str(sp.get('music_ss', 0)), '-i', sp['music_file'], '-t', str(total),
+             '-af', f"afade=t=in:d=0.4,afade=t=out:st={total - 1.5}:d=1.5", '-ar', '44100', '-ac', '2', f'{wd}/m.wav'])
+    elif sp.get('music', 'v2') == 'v2':
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import music2
+        music2.make(f'{wd}/m.wav', total, sp.get('bpm', 84), sp.get('seed', 5), acc, sp.get('key', 62))
+    else:
+        music(f'{wd}/m.wav', total, sp.get('bpm', 92), acc, sp.get('seed', 7))
     ins += ['-i', f'{wd}/m.wav']; a = len(sp['ov']) + 1
     fc += f"[{a}:a]loudnorm=I=-15:TP=-1.5:LRA=11[au]"
     run(['ffmpeg', '-nostdin', '-y', '-v', 'error', *ins, '-filter_complex', fc, '-map', f'[{last}]', '-map', '[au]',
