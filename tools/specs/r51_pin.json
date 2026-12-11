@@ -1,0 +1,43 @@
+{
+ "label": "Sync Body Method",
+ "title": "40 classes at home",
+ "sub": "One class for every mood, all to music. Plus personal online sessions.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/home/claude/w/r51/src/IMG_1394.mov",
+   "ss": 2.6,
+   "z": 1.5,
+   "cx": 0.4,
+   "cy": 0.63,
+   "label": "Core & glutes"
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_3447.mov",
+   "ss": 2.6,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "label": "Back & hips"
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_1398.mov",
+   "ss": 7.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.7,
+   "label": "Legs with a ball"
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_0798.mov",
+   "ss": 1.8,
+   "z": 1.6,
+   "cx": 0.72,
+   "cy": 0.6,
+   "label": "Live online with NOA"
+  }
+ ],
+ "fact_label": "Why music",
+ "fact": "Music you love makes the brain release *dopamine*, even before the best part.",
+ "source": "Salimpoor et al., Nature Neuroscience, 2011"
+}

@@ -1,0 +1,124 @@
+{
+ "bpm": 88,
+ "seed": 21,
+ "key": 64,
+ "accents": [
+  1,
+  4
+ ],
+ "shots": [
+  {
+   "f": "/home/claude/w/r51/src/IMG_1394.mov",
+   "ss": 2.6,
+   "dur": 3.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_1398.mov",
+   "ss": 7.6,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_3447.mov",
+   "ss": 2.6,
+   "dur": 2.8,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_1394.mov",
+   "ss": 9.6,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_0798.mov",
+   "ss": 1.8,
+   "dur": 3.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_0797.mov",
+   "ss": 3.6,
+   "dur": 3.0,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/home/claude/w/r51/src/IMG_1420.mov",
+   "ss": 3.6,
+   "dur": 2.8,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  }
+ ],
+ "ov": [
+  {
+   "type": "card",
+   "t0": 0,
+   "t1": 3.6,
+   "y": 110,
+   "label": "Sync Body Method",
+   "title": "No time for a studio?",
+   "title_size": 76,
+   "body": "*40* *classes* at home, one for every mood. All to music, no counting reps."
+  },
+  {
+   "type": "pill",
+   "t0": 3.6,
+   "t1": 6.2,
+   "y": 1390,
+   "text": "Heavy legs? *Glutes* and *hips*."
+  },
+  {
+   "type": "pill",
+   "t0": 6.2,
+   "t1": 9.0,
+   "y": 1390,
+   "text": "Stiff back? A slow *reach*."
+  },
+  {
+   "type": "pill",
+   "t0": 9.0,
+   "t1": 11.6,
+   "y": 1390,
+   "text": "Restless head? A *core* flow."
+  },
+  {
+   "type": "card",
+   "t0": 11.6,
+   "t1": 15.0,
+   "y": 110,
+   "label": "Personal online sessions",
+   "body": "Just you and me, live online. I *see* every move and correct it."
+  },
+  {
+   "type": "card",
+   "t0": 15.0,
+   "t1": 18.0,
+   "y": 110,
+   "label": "Why music",
+   "body": "Music you love makes the brain release *dopamine*, even before the best part comes.",
+   "source": "Salimpoor et al., Nature Neuroscience, 2011"
+  },
+  {
+   "type": "pill",
+   "t0": 18.0,
+   "t1": 20.8,
+   "y": 1390,
+   "text": "First lesson free. *Link* *in* *profile.*"
+  }
+ ]
+}
