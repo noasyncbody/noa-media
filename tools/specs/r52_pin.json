@@ -1,0 +1,7 @@
+{"label": "Back check", "title": "Rounded upper back?", "sub": "Open it over a small ball: chest, shoulders, upper back. One slow flow to music.", "dur": 5,
+ "cells": [
+  {"f": "/home/claude/w/r52/src/IMG_1403.mov", "ss": 9.6, "z": 1.3, "cx": 0.45, "cy": 0.6, "label": "Chest opens"},
+  {"f": "/home/claude/w/r52/src/IMG_1404.mov", "ss": 9.8, "z": 1.2, "cx": 0.45, "cy": 0.58, "label": "Upper back long"},
+  {"f": "/home/claude/w/r52/src/IMG_1407.mov", "ss": 2.8, "z": 1.2, "cx": 0.45, "cy": 0.62, "label": "Reach over the ball"},
+  {"f": "/home/claude/w/r52/src/IMG_1406.mov", "ss": 1.6, "z": 1.2, "cx": 0.5, "cy": 0.58, "label": "One long line"}],
+ "fact_label": "Research", "fact": "Slumped sitting measurably *reduces* *lung* *capacity* compared with upright sitting.", "source": "Lin et al., Archives of Physical Medicine and Rehabilitation, 2006"}
