@@ -1,0 +1,43 @@
+{
+ "label": "Hip check",
+ "title": "Tight hips?",
+ "sub": "Long hours of sitting keep the front of the hips folded. Open them on the mat: hip flexors, glutes, lower back.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/7343efed-IMG_4508.mov",
+   "ss": 0.0,
+   "z": 1.0,
+   "cx": 0.45,
+   "cy": 0.5,
+   "label": "Hip flexors long"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/3409d5cb-IMG_4507.mov",
+   "ss": 1.5,
+   "z": 1.25,
+   "cx": 0.45,
+   "cy": 0.65,
+   "label": "Bridge: glutes lift"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/584879c3-IMG_4506.mov",
+   "ss": 0.3,
+   "z": 1.25,
+   "cx": 0.45,
+   "cy": 0.62,
+   "label": "Knees side to side"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/0729e18f-IMG_4514.mov",
+   "ss": 5.4,
+   "z": 1.1,
+   "cx": 0.5,
+   "cy": 0.55,
+   "label": "Hips open, seated"
+  }
+ ],
+ "fact_label": "Anatomy",
+ "fact": "The *psoas* runs from the *lower* *spine* to the thigh bone, so tight hip flexors can tug on the lower back.",
+ "source": "Gray's Anatomy, 42nd edition, 2020"
+}
