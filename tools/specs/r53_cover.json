@@ -1,0 +1,21 @@
+{
+ "photo": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/6a1097d6-IMG_0166.jpeg",
+ "crop": [
+  0.0,
+  0.2,
+  0.82,
+  0.8
+ ],
+ "top": 1120,
+ "label": "Stress check",
+ "title": "Holiday stress?",
+ "title_size": 120,
+ "sub": "A *tired* face, *shallow* breath.",
+ "chips": [
+  "Shoulders",
+  "Breath",
+  "Calm"
+ ],
+ "line": "One song. *One* *flow.*",
+ "pad_top": 110
+}

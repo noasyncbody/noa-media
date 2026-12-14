@@ -1,0 +1,43 @@
+{
+ "label": "Stress check",
+ "title": "Holiday stress?",
+ "sub": "One song, one slow flow on the mat: chest, core, lower back, neck.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/2a5ff993-IMG_0577.mov",
+   "ss": 1.5,
+   "z": 1.25,
+   "cx": 0.45,
+   "cy": 0.62,
+   "label": "Arms up, hips lift"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/0972153f-IMG_0582.mov",
+   "ss": 3.4,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.55,
+   "label": "Opposite arm and leg"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/f2c6fa8e-IMG_0578.mov",
+   "ss": 9.3,
+   "z": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "label": "Bridge"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/9a981fbe-IMG_0569.mov",
+   "ss": 8.6,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.5,
+   "label": "Slow roll down"
+  }
+ ],
+ "fact_label": "Research",
+ "fact": "Slow *belly* *breathing* practice lowered *cortisol* in healthy adults over 8 weeks.",
+ "source": "Ma et al., Frontiers in Psychology, 2017"
+}
