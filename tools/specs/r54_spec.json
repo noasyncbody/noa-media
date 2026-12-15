@@ -1,0 +1,95 @@
+{
+ "bpm": 84,
+ "seed": 71,
+ "key": 60,
+ "accents": [
+  1,
+  4
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/8ff50e30-IMG_7780.mov",
+   "ss": 1.5,
+   "dur": 3.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/c83fdb24-IMG_7786.mov",
+   "ss": 6.8,
+   "dur": 2.8,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/eea5b05c-IMG_7782.mov",
+   "ss": 3.0,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/8a391f59-IMG_7779.mov",
+   "ss": 6.6,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/9cbd4b12-IMG_7781.mov",
+   "ss": 3.2,
+   "dur": 3.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  }
+ ],
+ "ov": [
+  {
+   "type": "card",
+   "t0": 0,
+   "t1": 3.6,
+   "y": 110,
+   "label": "Posture check",
+   "title": "Slumped all day?",
+   "title_size": 78,
+   "body": "Rounded shoulders look *shorter* and tired. Posture shapes mood too: upright sitters kept *better* mood under stress than slumped ones.",
+   "source": "Nair et al., Health Psychology, 2015"
+  },
+  {
+   "type": "pill",
+   "t0": 3.6,
+   "t1": 6.4,
+   "y": 1390,
+   "text": "Kneel tall and reach: the side body *lengthens.*"
+  },
+  {
+   "type": "pill",
+   "t0": 6.4,
+   "t1": 9.0,
+   "y": 1390,
+   "text": "Side lift: the waist and *core* hold you up."
+  },
+  {
+   "type": "pill",
+   "t0": 9.0,
+   "t1": 11.6,
+   "y": 1390,
+   "text": "Leg up, hips level: the back body *works.*"
+  },
+  {
+   "type": "card",
+   "t0": 11.6,
+   "t1": 15.0,
+   "y": 110,
+   "label": "Sync Body Method",
+   "title": "Stand taller.",
+   "title_size": 72,
+   "body": "Chest *open*, spine *long*, one slow flow to music. *First* *lesson* *free.*"
+  }
+ ]
+}

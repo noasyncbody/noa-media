@@ -1,0 +1,21 @@
+{
+ "photo": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/1571446b-IMG_0016.jpeg",
+ "crop": [
+  0.0,
+  0.06,
+  1.0,
+  0.88
+ ],
+ "top": 1120,
+ "label": "Posture check",
+ "title": "Slumped all day?",
+ "title_size": 120,
+ "sub": "Look *shorter*, feel *lower*.",
+ "chips": [
+  "Shoulders",
+  "Spine",
+  "Mood"
+ ],
+ "line": "Stand *taller* in one flow.",
+ "pad_top": 45
+}

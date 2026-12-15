@@ -1,0 +1,43 @@
+{
+ "label": "Posture check",
+ "title": "Slumped all day?",
+ "sub": "Stand taller with one slow flow on the mat: side body, core, back of the body.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/c83fdb24-IMG_7786.mov",
+   "ss": 7.0,
+   "z": 1.1,
+   "cx": 0.55,
+   "cy": 0.5,
+   "label": "Kneel tall, reach"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/eea5b05c-IMG_7782.mov",
+   "ss": 3.0,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.55,
+   "label": "Side lift"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/8ff50e30-IMG_7780.mov",
+   "ss": 1.5,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "label": "Hips up, feet on ball"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/8a391f59-IMG_7779.mov",
+   "ss": 6.6,
+   "z": 1.2,
+   "cx": 0.55,
+   "cy": 0.6,
+   "label": "Leg up, hips level"
+  }
+ ],
+ "fact_label": "Research",
+ "fact": "Upright sitters kept *better* *mood* and *self-esteem* under stress than slumped sitters.",
+ "source": "Nair et al., Health Psychology, 2015"
+}
