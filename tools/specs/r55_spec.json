@@ -1,0 +1,95 @@
+{
+ "bpm": 92,
+ "seed": 88,
+ "key": 62,
+ "accents": [
+  1,
+  3
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/9dba112e-IMG_4503.mov",
+   "ss": 1.0,
+   "dur": 3.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/ed5a79d4-IMG_4502.mov",
+   "ss": 0.4,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a62b8501-IMG_4486.mov",
+   "ss": 4.5,
+   "dur": 2.2,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/0d8fd43a-IMG_4485.mov",
+   "ss": 2.0,
+   "dur": 2.8,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/ee02a5e8-IMG_4511.mov",
+   "ss": 5.4,
+   "dur": 2.9,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  }
+ ],
+ "ov": [
+  {
+   "type": "card",
+   "t0": 0,
+   "t1": 3.4,
+   "y": 80,
+   "label": "Core check",
+   "title": "Crunches hurt your neck?",
+   "title_size": 60,
+   "body": "Belly still *sticks* *out*, neck and lower back strain. Full sit-ups load the lower spine heavily; *gentle* curl-ups far less.",
+   "source": "Axler & McGill, Medicine & Science in Sports & Exercise, 1997"
+  },
+  {
+   "type": "pill",
+   "t0": 3.4,
+   "t1": 6.0,
+   "y": 1390,
+   "text": "Ball between the knees: inner thighs *switch* *on.*"
+  },
+  {
+   "type": "pill",
+   "t0": 6.0,
+   "t1": 8.2,
+   "y": 1390,
+   "text": "Ball under the back, legs reach: the waist *works.*"
+  },
+  {
+   "type": "pill",
+   "t0": 8.2,
+   "t1": 11.0,
+   "y": 1390,
+   "text": "Ball under the back, a *small* curl: neck at ease."
+  },
+  {
+   "type": "card",
+   "t0": 11.0,
+   "t1": 13.9,
+   "y": 110,
+   "label": "Sync Body Method",
+   "title": "Strong core, easy neck.",
+   "title_size": 64,
+   "body": "Small moves, a soft ball, then a long *stretch* to music. *First* *lesson* *free.*"
+  }
+ ]
+}

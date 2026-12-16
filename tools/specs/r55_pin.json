@@ -1,0 +1,43 @@
+{
+ "label": "Core check",
+ "title": "Crunches hurt?",
+ "sub": "Work the deep core lying down: a soft ball, small moves, an easy neck.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/9dba112e-IMG_4503.mov",
+   "ss": 1.0,
+   "z": 1.25,
+   "cx": 0.5,
+   "cy": 0.6,
+   "label": "Ball between the knees"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a62b8501-IMG_4486.mov",
+   "ss": 4.5,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.58,
+   "label": "Legs reach, ball under back"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/0d8fd43a-IMG_4485.mov",
+   "ss": 2.0,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.58,
+   "label": "Small curl over the ball"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/ee02a5e8-IMG_4511.mov",
+   "ss": 5.4,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.62,
+   "label": "Long back stretch"
+  }
+ ],
+ "fact_label": "Research",
+ "fact": "Full sit-ups load the lower spine *heavily.* Gentle curl-ups work the abs with far less load.",
+ "source": "Axler & McGill, Med Sci Sports Exerc, 1997"
+}
