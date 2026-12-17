@@ -221,7 +221,27 @@ def reel(spec, out):
     else:
         music(f'{wd}/m.wav', total, sp.get('bpm', 92), acc, sp.get('seed', 7))
     ins += ['-i', f'{wd}/m.wav']; a = len(sp['ov']) + 1
-    fc += f"[{a}:a]loudnorm=I=-15:TP=-1.5:LRA=11[au]"
+    vsh = [(k, s) for k, s in enumerate(sp['shots']) if s.get('voice')]
+    if vsh:   # shots with NOA speaking: keep their own sound, music ducked under the voice
+        vparts = []
+        for k, s in enumerate(sp['shots']):
+            d = s['dur'] + s.get('freeze', 0); vp = f'{wd}/va{k}.wav'
+            if s.get('voice'):
+                run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', str(s['ss']), '-i', s['f'], '-t', str(d), '-vn',
+                     '-af', f"highpass=f=80,afade=t=in:d=0.05,afade=t=out:st={max(0, d - 0.08)}:d=0.08,apad=whole_dur={d}",
+                     '-ar', '44100', '-ac', '2', vp])
+            else:
+                run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-t', str(d), vp])
+            vparts.append(vp)
+        open(f'{wd}/va.txt', 'w').write(''.join(f"file '{p}'\n" for p in vparts))
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{wd}/va.txt', f'{wd}/voice.wav'])
+        ins += ['-i', f'{wd}/voice.wav']
+        duck = '+'.join(f"between(t,{cuts[k]},{cuts[k] + s['dur'] + s.get('freeze', 0)})" for k, s in vsh)
+        mv = sp.get('music_under_voice', 0.12)
+        fc += (f"[{a}:a]volume='if({duck},{mv},1)':eval=frame[mu];[{a + 1}:a]loudnorm=I=-16:TP=-2,volume=1.6[vo];"
+               f"[mu][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11[au]")
+    else:
+        fc += f"[{a}:a]loudnorm=I=-15:TP=-1.5:LRA=11[au]"
     run(['ffmpeg', '-nostdin', '-y', '-v', 'error', *ins, '-filter_complex', fc, '-map', f'[{last}]', '-map', '[au]',
          '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', '30',
          '-c:a', 'aac', '-b:a', '192k', '-t', str(total), '-movflags', '+faststart', out])

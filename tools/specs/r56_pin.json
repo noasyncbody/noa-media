@@ -1,0 +1,43 @@
+{
+ "label": "Glutes check",
+ "title": "Sleepy glutes?",
+ "sub": "Glutes, waist and inner thighs in one slow flow on the mat, with a soft ball.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/45fbeaeb-IMG_1872.mov",
+   "ss": 1.8,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "label": "Side leg lift"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/02076cde-IMG_1873.mov",
+   "ss": 2.5,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "label": "Knee lift, all fours"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/1a1bec89-IMG_1884.mov",
+   "ss": 5.0,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.62,
+   "label": "Leg kicks over the ball"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/48f5a560-IMG_1869.mov",
+   "ss": 0.2,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.62,
+   "label": "Bridge, arms up"
+  }
+ ],
+ "fact_label": "Research",
+ "fact": "Side-lying leg lifts are among the *strongest* moves for the side glutes.",
+ "source": "Distefano et al., J Orthop Sports Phys Ther, 2009"
+}

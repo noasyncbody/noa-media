@@ -1,0 +1,21 @@
+{
+ "photo": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/6deece81-IMG_0314.jpeg",
+ "crop": [
+  0.0,
+  0.0,
+  1.0,
+  0.8
+ ],
+ "top": 1120,
+ "label": "Glutes check",
+ "title": "Flat, sleepy glutes?",
+ "title_size": 110,
+ "sub": "Hours of sitting, hips that *sway.*",
+ "chips": [
+  "Glutes",
+  "Waist",
+  "Inner thighs"
+ ],
+ "line": "Wake them up *on* *the* *mat.*",
+ "pad_top": 200
+}

@@ -1,0 +1,149 @@
+{
+ "bpm": 96,
+ "seed": 104,
+ "key": 64,
+ "accents": [
+  3,
+  6
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/6bf6a188-IMG_1858.mov",
+   "ss": 1.78,
+   "dur": 1.45,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/6bf6a188-IMG_1858.mov",
+   "ss": 4.0,
+   "dur": 3.3,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/6bf6a188-IMG_1858.mov",
+   "ss": 7.38,
+   "dur": 1.7,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/45fbeaeb-IMG_1872.mov",
+   "ss": 1.8,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/02076cde-IMG_1873.mov",
+   "ss": 2.5,
+   "dur": 2.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/1a1bec89-IMG_1884.mov",
+   "ss": 5.0,
+   "dur": 2.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/48f5a560-IMG_1869.mov",
+   "ss": 0.2,
+   "dur": 2.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/7f92d22c-IMG_1863.mov",
+   "ss": 1.18,
+   "dur": 3.0,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  }
+ ],
+ "ov": [
+  {
+   "type": "pill",
+   "t0": 0,
+   "t1": 1.45,
+   "y": 110,
+   "text": "Sitting *all* *day?*"
+  },
+  {
+   "type": "pill",
+   "t0": 1.45,
+   "t1": 4.75,
+   "y": 110,
+   "text": "Your hips *need* this."
+  },
+  {
+   "type": "pill",
+   "t0": 4.75,
+   "t1": 6.45,
+   "y": 110,
+   "text": "Do it *with* *me.*"
+  },
+  {
+   "type": "card",
+   "t0": 6.45,
+   "t1": 11.45,
+   "y": 110,
+   "label": "Glutes check",
+   "title": "Flat, sleepy glutes?",
+   "title_size": 64,
+   "body": "Weak side glutes: a *flat* look and hips that *sway* on every step. Side-lying leg lifts are among the *strongest* moves for them.",
+   "source": "Distefano et al., J Orthop Sports Phys Ther, 2009"
+  },
+  {
+   "type": "pill",
+   "t0": 6.45,
+   "t1": 9.05,
+   "y": 1390,
+   "text": "Side leg lift: side glutes and *waist.*"
+  },
+  {
+   "type": "pill",
+   "t0": 9.05,
+   "t1": 11.45,
+   "y": 1390,
+   "text": "Knee lift on all fours: glutes *switch* *on.*"
+  },
+  {
+   "type": "pill",
+   "t0": 11.45,
+   "t1": 13.85,
+   "y": 1390,
+   "text": "Leg kicks over the ball: inner thighs and *core.*"
+  },
+  {
+   "type": "pill",
+   "t0": 13.85,
+   "t1": 16.25,
+   "y": 1390,
+   "text": "Bridge, arms up: glutes and back *together.*"
+  },
+  {
+   "type": "pill",
+   "t0": 16.25,
+   "t1": 19.25,
+   "y": 110,
+   "text": "First lesson *free.* Link in profile."
+  }
+ ],
+ "music_under_voice": 0.1
+}
