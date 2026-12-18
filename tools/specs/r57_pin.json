@@ -1,0 +1,43 @@
+{
+ "label": "Personal sessions",
+ "title": "Just you and me.",
+ "sub": "Personal online sessions: live on your screen, your pace, every move corrected.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/57398246-IMG_0799.mov",
+   "ss": 1.0,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.68,
+   "label": "Live on your screen"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/149342f6-IMG_0800.mov",
+   "ss": 11.0,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.68,
+   "label": "Your pace"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/14ed41f6-IMG_0801.mov",
+   "ss": 2.2,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.68,
+   "label": "Corrected in real time"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/313e9c58-IMG_0796.mov",
+   "ss": 2.0,
+   "z": 1.2,
+   "cx": 0.55,
+   "cy": 0.65,
+   "label": "At home, on your mat"
+  }
+ ],
+ "fact_label": "Research",
+ "fact": "Supervised training brought *bigger* strength gains than training alone.",
+ "source": "Mazzetti et al., Med Sci Sports Exerc, 2000"
+}

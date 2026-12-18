@@ -1,0 +1,126 @@
+{
+ "bpm": 88,
+ "seed": 121,
+ "key": 60,
+ "accents": [
+  2,
+  5
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a520110a-IMG_1857.mov",
+   "ss": 1.82,
+   "dur": 2.25,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a520110a-IMG_1857.mov",
+   "ss": 4.05,
+   "dur": 1.55,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/313e9c58-IMG_0796.mov",
+   "ss": 2.0,
+   "dur": 3.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/57398246-IMG_0799.mov",
+   "ss": 1.0,
+   "dur": 2.6,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.68
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/149342f6-IMG_0800.mov",
+   "ss": 11.0,
+   "dur": 2.6,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.68
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/14ed41f6-IMG_0801.mov",
+   "ss": 2.2,
+   "dur": 2.5,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.68
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/bb9ee2d3-IMG_1864.mov",
+   "ss": 1.45,
+   "dur": 2.5,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  }
+ ],
+ "ov": [
+  {
+   "type": "pill",
+   "t0": 0,
+   "t1": 2.25,
+   "y": 110,
+   "text": "Personal sessions *online.*"
+  },
+  {
+   "type": "pill",
+   "t0": 2.25,
+   "t1": 3.8,
+   "y": 110,
+   "text": "Just *you* *and* *me.*"
+  },
+  {
+   "type": "card",
+   "t0": 3.8,
+   "t1": 7.2,
+   "y": 110,
+   "label": "Personal sessions",
+   "title": "Training alone at home?",
+   "title_size": 60,
+   "body": "Nobody sees your form, so small mistakes *repeat*. Supervised training brought *bigger* strength gains than training alone.",
+   "source": "Mazzetti et al., Medicine & Science in Sports & Exercise, 2000"
+  },
+  {
+   "type": "pill",
+   "t0": 7.2,
+   "t1": 9.8,
+   "y": 1390,
+   "text": "Live on your screen: I watch *every* move."
+  },
+  {
+   "type": "pill",
+   "t0": 9.8,
+   "t1": 12.4,
+   "y": 1390,
+   "text": "Your pace, your body, *my* *eyes.*"
+  },
+  {
+   "type": "pill",
+   "t0": 12.4,
+   "t1": 14.9,
+   "y": 1390,
+   "text": "Corrected in *real* *time*, to music."
+  },
+  {
+   "type": "pill",
+   "t0": 14.9,
+   "t1": 17.4,
+   "y": 110,
+   "text": "First lesson *free.* Link in profile."
+  }
+ ],
+ "music_under_voice": 0.1
+}
