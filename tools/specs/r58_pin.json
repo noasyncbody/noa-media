@@ -1,0 +1,43 @@
+{
+ "label": "Holiday check",
+ "title": "Holiday dinner ahead?",
+ "sub": "One song, one slow flow on the mat: chest, hips, waist and back.",
+ "dur": 5,
+ "cells": [
+  {
+   "f": "/mnt/user-data/uploads/IMG_1885.mov",
+   "ss": 2.6,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.65,
+   "label": "Arm circle over the ball"
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1881.mov",
+   "ss": 5.5,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.62,
+   "label": "Long lunge"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/1d9ea97a-IMG_1880.mov",
+   "ss": 1.8,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "label": "Knees side to side"
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1877.mov",
+   "ss": 11.0,
+   "z": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "label": "Slow roll down"
+  }
+ ],
+ "fact_label": "Research",
+ "fact": "Even light movement after a meal *lowers* blood sugar compared with sitting.",
+ "source": "Buffey et al., Sports Medicine, 2022"
+}

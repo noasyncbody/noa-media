@@ -1,0 +1,119 @@
+{
+ "bpm": 80,
+ "seed": 133,
+ "key": 65,
+ "accents": [
+  1,
+  5
+ ],
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/2673b4ca-IMG_1862.mov",
+   "ss": 1.35,
+   "dur": 3.8,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1885.mov",
+   "ss": 2.6,
+   "dur": 3.4,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1881.mov",
+   "ss": 5.5,
+   "dur": 2.8,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/1d9ea97a-IMG_1880.mov",
+   "ss": 1.8,
+   "dur": 2.6,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1877.mov",
+   "ss": 11.0,
+   "dur": 3.0,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1882.mov",
+   "ss": 11.0,
+   "dur": 3.2,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  }
+ ],
+ "ov": [
+  {
+   "type": "pill",
+   "t0": 0,
+   "t1": 3.8,
+   "y": 110,
+   "text": "One song. One *combination.*"
+  },
+  {
+   "type": "card",
+   "t0": 3.8,
+   "t1": 7.2,
+   "y": 110,
+   "label": "Holiday check",
+   "title": "Holiday dinner ahead?",
+   "title_size": 64,
+   "body": "Hours at the table, a *heavy* belly, a sugar spike. Even light movement after a meal *lowers* blood sugar compared with sitting.",
+   "source": "Buffey et al., Sports Medicine, 2022"
+  },
+  {
+   "type": "pill",
+   "t0": 3.8,
+   "t1": 7.2,
+   "y": 1390,
+   "text": "Arm circle over the ball: chest and side body *open.*"
+  },
+  {
+   "type": "pill",
+   "t0": 7.2,
+   "t1": 10.0,
+   "y": 1390,
+   "text": "Long lunge: the front of the hips *opens.*"
+  },
+  {
+   "type": "pill",
+   "t0": 10.0,
+   "t1": 12.6,
+   "y": 1390,
+   "text": "Knees side to side: hips and waist *unwind.*"
+  },
+  {
+   "type": "pill",
+   "t0": 12.6,
+   "t1": 15.6,
+   "y": 1390,
+   "text": "Roll down slowly: the back *lets* *go.*"
+  },
+  {
+   "type": "card",
+   "t0": 15.6,
+   "t1": 18.8,
+   "y": 110,
+   "label": "Sync Body Method",
+   "title": "One song. Lighter body.",
+   "title_size": 60,
+   "body": "Before or after the dinner, like *meditation*. *First* *lesson* *free.*"
+  }
+ ],
+ "music_under_voice": 0.1
+}
