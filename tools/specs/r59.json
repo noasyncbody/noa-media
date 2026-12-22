@@ -1,0 +1,115 @@
+{
+ "xfade": 0.45,
+ "bpm": 72,
+ "seed": 151,
+ "key": 62,
+ "accents": [
+  2,
+  5
+ ],
+ "music_under_voice": 0.1,
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/40a5a61c-IMG_1860.mov",
+   "ss": 1.8,
+   "dur": 2.7,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/40a5a61c-IMG_1860.mov",
+   "ss": 4.15,
+   "dur": 1.75,
+   "voice": true,
+   "cut": true
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/036d1587-IMG_1883.mov",
+   "ss": 1.6,
+   "dur": 3.2
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/7723eb58-IMG_1879.mov",
+   "ss": 1.3,
+   "dur": 3.0
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a9aa156d-IMG_1878.mov",
+   "ss": 2.2,
+   "dur": 3.2
+  },
+  {
+   "type": "fact",
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/036d1587-IMG_1883.mov",
+   "ss": 2.2,
+   "dur": 3.6,
+   "label": "Did you know",
+   "big": "30 s",
+   "text": "A gentle 30-second hold lengthened tight hamstrings as well as a full minute.",
+   "source": "Bandy & Irion, Physical Therapy, 1994"
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/74ef4da7-IMG_1868.mov",
+   "ss": 10.4,
+   "dur": 3.2
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/036d1587-IMG_1883.mov",
+   "ss": 12.6,
+   "dur": 3.2
+  }
+ ],
+ "ov": [
+  {
+   "shot": 0,
+   "text": "You don't need to be\nflexible to start.",
+   "y": 170,
+   "size": 78,
+   "italic": true,
+   "d0": 0.05
+  },
+  {
+   "shot": 1,
+   "text": "Just watch.",
+   "y": 170,
+   "size": 86,
+   "italic": true,
+   "d0": 0.02
+  },
+  {
+   "shot": 2,
+   "label": "Sync Body Method",
+   "text": "Tight hamstrings?",
+   "y": 150,
+   "size": 104
+  },
+  {
+   "shot": 3,
+   "text": "No forcing.",
+   "y": 170,
+   "size": 96,
+   "italic": true
+  },
+  {
+   "shot": 4,
+   "text": "Just a long, slow line.",
+   "y": 170,
+   "size": 88,
+   "italic": true
+  },
+  {
+   "shot": 6,
+   "text": "Breathe. Let them melt.",
+   "y": 170,
+   "size": 88,
+   "italic": true
+  },
+  {
+   "shot": 7,
+   "label": "First lesson free",
+   "text": "Link in profile",
+   "y": 170,
+   "size": 72,
+   "italic": true
+  }
+ ]
+}
