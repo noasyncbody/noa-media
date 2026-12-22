@@ -15,12 +15,19 @@ def mask(bgr):
     s = _sess(); m = s.run(None, {s.get_inputs()[0].name: x})[0][0, 0]
     m = (m - m.min()) / (m.max() - m.min() + 1e-6)
     return cv2.resize(m, (w, h))
-def apply(bgr, m, dark=0.5, blur=0.035, feather=0.012):
+def apply(bgr, m, dark=0.5, blur=0.035, grow=0.012):
+    """Sharpness follows a grown mask (thin features like the nose never blur);
+    darkening follows the tight mask (no bright halo)."""
     h, w = bgr.shape[:2]
-    k = int(max(h, w) * feather) | 1
-    a = cv2.GaussianBlur(np.clip((m - 0.25) / 0.5, 0, 1), (k, k), 0)
-    a = cv2.erode(a, np.ones((3, 3), np.uint8))[..., None]
+    tight = (m > 0.04).astype(np.uint8)
+    d = int(max(h, w) * grow) | 1
+    grown = cv2.dilate(tight, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (d, d)))
+    kf = int(max(h, w) * 0.01) | 1
+    a_sharp = cv2.GaussianBlur(grown.astype(np.float32), (kf, kf), 0)[..., None]
+    kt = int(max(h, w) * 0.006) | 1
+    a_lit = cv2.GaussianBlur(tight.astype(np.float32), (kt, kt), 0)[..., None]
     sm = cv2.resize(bgr, (w // 4, h // 4)); kb = int(max(h, w) * blur / 4) | 1
-    bg = cv2.resize(cv2.GaussianBlur(sm, (kb, kb), 0), (w, h)).astype(np.float32) * dark
-    out = bg * (1 - a) + bgr.astype(np.float32) * a
+    bg = cv2.resize(cv2.GaussianBlur(sm, (kb, kb), 0), (w, h)).astype(np.float32)
+    mix = bg * (1 - a_sharp) + bgr.astype(np.float32) * a_sharp
+    out = mix * (dark + (1 - dark) * a_lit)
     return np.clip(out, 0, 255).astype(np.uint8)
