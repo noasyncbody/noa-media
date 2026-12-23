@@ -52,7 +52,15 @@ def title_png(o, path):
         lw = d.textlength(lab, font=fl); shadow_text(im, ((W - lw) / 2, y), lab, fl, fill=GOLD + (255,), blur=6, alpha=120); y += 52
     f = serif(o.get('size', 92), o.get('weight', 500), o.get('italic', False))
     for ln in lines_for(o['text'], f, o.get('maxw', 900)):
-        lw = d.textlength(ln, font=f); shadow_text(im, ((W - lw) / 2, y), ln, f); y += int(f.size * 1.05)
+        lw = d.textlength(ln, font=f); x = (W - lw) / 2
+        if o.get('sub'):
+            cl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(cl).text((x, y), ln, font=f, fill=(20, 14, 10, 150), stroke_width=14, stroke_fill=(20, 14, 10, 150))
+            im.alpha_composite(cl.filter(ImageFilter.GaussianBlur(16)))
+            ImageDraw.Draw(im).text((x, y), ln, font=f, fill=(255, 250, 242), stroke_width=1, stroke_fill=(40, 30, 22))
+        else:
+            shadow_text(im, (x, y), ln, f)
+        y += int(f.size * 1.05)
     im.save(path)
 
 
@@ -81,7 +89,7 @@ def seg_full(s, out):
     crop = (f"crop=w='min(iw,ih*9/16)/{z}':h='min(ih,iw*16/9)/{z}':"
             f"x='max(0,min(iw-ow,iw*{cx}-ow/2))':y='max(0,min(ih-oh,ih*{cy}-oh/2))'")
     sp = s.get('speed', 1.0); pts = f",setpts=PTS/{sp}" if sp != 1.0 else ''
-    vf = f"{tm}{crop},scale={W}:{H}:flags=lanczos,setsar=1{pts},fps=30,{GRADE},format=yuv420p"
+    vf = f"{tm}{crop},scale={W}:{H}:flags=lanczos,setsar=1{pts},fps=30,{GRADE}{SPEC_ISO.get('post','')},format=yuv420p"
     noa.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', str(s['ss']), '-i', src, '-t', str(s['dur'] * sp),
              '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', out])
     if s.get('iso', SPEC_ISO.get('on')):
@@ -99,7 +107,7 @@ SPEC_ISO = {}
 
 def reel(spec, out):
     sp = json.load(open(spec)); wd = tempfile.mkdtemp(); X = sp.get('xfade', 0.4)
-    SPEC_ISO.clear(); SPEC_ISO.update({'on': sp.get('iso', False), 'dark': sp.get('iso_dark', 0.45)})
+    SPEC_ISO.clear(); SPEC_ISO.update({'on': sp.get('iso', False), 'dark': sp.get('iso_dark', 0.45), 'post': (',' + sp['post']) if sp.get('post') else ''})
     parts, durs = [], []
     for i, s in enumerate(sp['shots']):
         p = f'{wd}/s{i}.mp4'
@@ -131,7 +139,8 @@ def reel(spec, out):
         ins += ['-loop', '1', '-t', str(total), '-i', png]
         t0 = starts[o['shot']] + o.get('d0', 0.15) if 'shot' in o else o['t0']
         t1 = (starts[o['shot']] + durs[o['shot']] - o.get('d1', 0.2)) if 'shot' in o else o['t1']
-        fade = (f"fade=t=in:st={t0}:d=0.35:alpha=1," if t0 > 0.05 else '') + f"fade=t=out:st={t1 - 0.35}:d=0.35:alpha=1"
+        fd = o.get('fade', 0.35)
+        fade = (f"fade=t=in:st={t0}:d={fd}:alpha=1," if t0 > 0.05 else '') + f"fade=t=out:st={t1 - fd}:d={fd}:alpha=1"
         fc += f"[{n + j}:v]format=rgba,{fade}[f{j}];[{last}][f{j}]overlay=0:0:enable='between(t,{t0},{t1})'[x{j}];"; last = f'x{j}'
     a = n + len(sp.get('ov', []))
     sys.path.insert(0, HERE); import music2

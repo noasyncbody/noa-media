@@ -9,7 +9,7 @@
   6
  ],
  "music_under_voice": 0.12,
- "iso": true,
+ "iso": false,
  "iso_dark": 0.5,
  "shots": [
   {
@@ -73,18 +73,109 @@
  ],
  "ov": [
   {
-   "shot": 1,
+   "t0": 0.15,
+   "t1": 1.85,
+   "text": "No counting,",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 1.85,
+   "t1": 3.75,
+   "text": "just flow.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 3.95,
+   "t1": 6.95,
+   "text": "In my class, you don't push it through.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 7.35,
+   "t1": 9.9,
+   "text": "You just melt into it.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 10.6,
+   "t1": 12.6,
+   "text": "It feels like dancing,",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.9,
+   "text": "not like a workout.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 16.4,
+   "t1": 17.72,
+   "text": "It's not a workout,",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 17.72,
+   "t1": 18.55,
+   "text": "it's where I live.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "shot": 0,
    "label": "Sync Body Method",
-   "text": "No counting. Just flow.",
-   "y": 170,
-   "size": 96
+   "text": "Pilates that feels like dancing",
+   "y": 330,
+   "size": 80,
+   "italic": true,
+   "maxw": 900
   },
   {
    "shot": 6,
    "label": "First lesson free",
    "text": "Link in profile",
-   "y": 170,
+   "y": 340,
    "size": 84
   }
- ]
+ ],
+ "post": "hqdn3d=2.5:2:6:5,eq=brightness=-0.02:contrast=1.02,vignette=angle=PI/5"
 }
