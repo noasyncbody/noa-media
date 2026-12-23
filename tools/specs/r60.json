@@ -1,0 +1,90 @@
+{
+ "xfade": 0.45,
+ "bpm": 70,
+ "seed": 160,
+ "key": 64,
+ "accents": [
+  1,
+  4,
+  6
+ ],
+ "music_under_voice": 0.12,
+ "iso": true,
+ "iso_dark": 0.5,
+ "shots": [
+  {
+   "f": "/mnt/user-data/uploads/e1891251-IMG_1991.mov",
+   "ss": 2.7,
+   "dur": 4.0,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "ss": 4.0,
+   "dur": 4.0,
+   "vo": {
+    "f": "/mnt/user-data/uploads/2aa0dfa5-IMG_1992.mov",
+    "ss": 1.1,
+    "dur": 3.15,
+    "at": 0.3
+   }
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2022_1.mov",
+   "ss": 1.6,
+   "dur": 3.6,
+   "vo": {
+    "f": "/mnt/user-data/uploads/2aa0dfa5-IMG_1992.mov",
+    "ss": 4.05,
+    "dur": 2.75,
+    "at": 0.2
+   }
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2018_1.mov",
+   "ss": 28.0,
+   "dur": 3.4,
+   "vo": {
+    "f": "/mnt/user-data/uploads/5cc4b062-IMG_1993.mov",
+    "ss": 0.5,
+    "dur": 4.45,
+    "at": 0.3
+   }
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2016_1.mov",
+   "ss": 30.5,
+   "dur": 3.5,
+   "z": 1.3,
+   "cx": 0.5,
+   "cy": 0.55
+  },
+  {
+   "f": "/mnt/user-data/uploads/7ae1d4bd-IMG_2003.mov",
+   "ss": 0.6,
+   "dur": 2.5,
+   "voice": true
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2023_1.mov",
+   "ss": 3.6,
+   "dur": 3.8
+  }
+ ],
+ "ov": [
+  {
+   "shot": 1,
+   "label": "Sync Body Method",
+   "text": "No counting. Just flow.",
+   "y": 170,
+   "size": 96
+  },
+  {
+   "shot": 6,
+   "label": "First lesson free",
+   "text": "Link in profile",
+   "y": 170,
+   "size": 84
+  }
+ ]
+}

@@ -31,3 +31,21 @@ def apply(bgr, m, dark=0.5, blur=0.035, grow=0.012):
     mix = bg * (1 - a_sharp) + bgr.astype(np.float32) * a_sharp
     out = mix * (dark + (1 - dark) * a_lit)
     return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def video(src, dst, dark=0.45, every=3):
+    """Isolate NOA in a rendered 1080x1920 segment: mask every `every` frames, reuse in between."""
+    import subprocess
+    cap = cv2.VideoCapture(src); fps = cap.get(cv2.CAP_PROP_FPS) or 30
+    w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)); h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}',
+                          '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium',
+                          '-pix_fmt', 'yuv420p', dst], stdin=subprocess.PIPE)
+    i = 0; m = None
+    while True:
+        ok, fr = cap.read()
+        if not ok: break
+        if i % every == 0: m = mask(fr)
+        out = apply(fr, m, dark=dark)
+        p.stdin.write(cv2.cvtColor(out, cv2.COLOR_BGR2RGB).tobytes()); i += 1
+    p.stdin.close(); p.wait(); cap.release()

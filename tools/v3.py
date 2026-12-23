@@ -84,6 +84,9 @@ def seg_full(s, out):
     vf = f"{tm}{crop},scale={W}:{H}:flags=lanczos,setsar=1{pts},fps=30,{GRADE},format=yuv420p"
     noa.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', str(s['ss']), '-i', src, '-t', str(s['dur'] * sp),
              '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', out])
+    if s.get('iso', SPEC_ISO.get('on')):
+        import subj, shutil; tmp = out + '.iso.mp4'
+        subj.video(out, tmp, dark=s.get('iso_dark', SPEC_ISO.get('dark', 0.45))); shutil.move(tmp, out)
 
 
 def frame_at(src, ss, path):
@@ -92,8 +95,11 @@ def frame_at(src, ss, path):
              '-vf', f"{tm}crop=w='min(iw,ih*9/16)':h='min(ih,iw*16/9)',scale={W}:{H}", path])
 
 
+SPEC_ISO = {}
+
 def reel(spec, out):
     sp = json.load(open(spec)); wd = tempfile.mkdtemp(); X = sp.get('xfade', 0.4)
+    SPEC_ISO.clear(); SPEC_ISO.update({'on': sp.get('iso', False), 'dark': sp.get('iso_dark', 0.45)})
     parts, durs = [], []
     for i, s in enumerate(sp['shots']):
         p = f'{wd}/s{i}.mp4'
@@ -132,17 +138,20 @@ def reel(spec, out):
     acc = [starts[k] for k in sp.get('accents', [])]
     music2.make(f'{wd}/m.wav', total, sp.get('bpm', 76), sp.get('seed', 5), acc, sp.get('key', 62))
     ins += ['-i', f'{wd}/m.wav']
-    vsh = [(k, s) for k, s in enumerate(sp['shots']) if s.get('voice')]
+    vsh = []
+    for k, s in enumerate(sp['shots']):
+        if s.get('voice'): vsh.append((k, {'f': s['f'], 'ss': s['ss'], 'dur': s['dur'], 'at': 0}))
+        if s.get('vo'): vsh.append((k, dict(s['vo'], at=s['vo'].get('at', 0.2))))
     if vsh:
         dl = []
         for idx, (k, s) in enumerate(vsh):
-            vp = f'{wd}/va{k}.wav'
+            vp = f'{wd}/va{idx}.wav'
             noa.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', str(s['ss']), '-i', s['f'], '-t', str(s['dur']), '-vn',
                      '-af', f"highpass=f=80,afade=t=in:d=0.05,afade=t=out:st={max(0, s['dur'] - 0.1)}:d=0.1",
                      '-ar', '44100', '-ac', '2', vp])
-            ins += ['-i', vp]; ms = int(starts[k] * 1000)
+            ins += ['-i', vp]; ms = int((starts[k] + s['at']) * 1000)
             fc += f"[{a + 1 + idx}:a]adelay={ms}|{ms},apad=whole_dur={total}[d{idx}];"; dl.append(f'[d{idx}]')
-        duck = '+'.join(f"between(t,{starts[k]},{starts[k] + s['dur']})" for k, s in vsh)
+        duck = '+'.join(f"between(t,{starts[k] + s['at']},{starts[k] + s['at'] + s['dur']})" for k, s in vsh)
         fc += (f"{''.join(dl)}amix=inputs={len(dl)}:normalize=0,loudnorm=I=-16:TP=-2,volume=1.6[vo];"
                f"[{a}:a]volume='if({duck},{sp.get('music_under_voice', 0.1)},1)':eval=frame[mu];"
                f"[mu][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11[au]")
