@@ -1,0 +1,79 @@
+{
+ "xfade": 0.45,
+ "bpm": 66,
+ "seed": 161,
+ "key": 65,
+ "accents": [
+  0,
+  2,
+  4
+ ],
+ "iso": false,
+ "post": "hqdn3d=2.5:2:6:5,eq=brightness=-0.02:contrast=1.02,vignette=angle=PI/5",
+ "shots": [
+  {
+   "f": "/mnt/user-data/uploads/1958bc52-IMG_2021.mov",
+   "ss": 0.2,
+   "dur": 2.3
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2025_1.mov",
+   "ss": 6.3,
+   "dur": 3.0
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2010.mov",
+   "ss": 9.0,
+   "dur": 3.6,
+   "z": 1.35,
+   "cx": 0.5,
+   "cy": 0.8
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2024_1.mov",
+   "ss": 7.0,
+   "dur": 3.0
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2019_1.mov",
+   "ss": 29.9,
+   "dur": 2.3
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2023_1.mov",
+   "ss": 4.8,
+   "dur": 3.0
+  }
+ ],
+ "ov": [
+  {
+   "shot": 0,
+   "label": "From my studio to your home",
+   "text": "Merry Christmas",
+   "y": 340,
+   "size": 96,
+   "italic": true
+  },
+  {
+   "shot": 2,
+   "text": "Slow down. Breathe.",
+   "y": 380,
+   "size": 84,
+   "italic": true
+  },
+  {
+   "shot": 4,
+   "text": "Move with joy.",
+   "y": 340,
+   "size": 84,
+   "italic": true
+  },
+  {
+   "shot": 5,
+   "label": "First lesson free",
+   "text": "Link in profile",
+   "y": 340,
+   "size": 80
+  }
+ ]
+}
