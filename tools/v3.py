@@ -61,6 +61,15 @@ def title_png(o, path):
         else:
             shadow_text(im, (x, y), ln, f)
         y += int(f.size * 1.05)
+    if o.get('note'):
+        fn = serif(o.get('note_size', 52), 500, True); y += 10
+        for ln in lines_for(o['note'], fn, o.get('maxw', 900)):
+            lw = d.textlength(ln, font=fn); x = (W - lw) / 2
+            cl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(cl).text((x, y), ln, font=fn, fill=(20, 14, 10, 140), stroke_width=12, stroke_fill=(20, 14, 10, 140))
+            im.alpha_composite(cl.filter(ImageFilter.GaussianBlur(14)))
+            ImageDraw.Draw(im).text((x, y), ln, font=fn, fill=(255, 246, 232))
+            y += int(fn.size * 1.1)
     im.save(path)
 
 
