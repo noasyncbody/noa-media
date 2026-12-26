@@ -49,10 +49,10 @@ def title_png(o, path):
     y = o.get('y', 150)
     if o.get('label'):
         fl = serif(30, 600); lab = '  '.join(o['label'].upper())
-        lw = d.textlength(lab, font=fl); shadow_text(im, ((W - lw) / 2, y), lab, fl, fill=GOLD + (255,), blur=6, alpha=120); y += 52
+        lw = d.textlength(lab, font=fl); shadow_text(im, (o.get('cx', W / 2) - lw / 2, y), lab, fl, fill=GOLD + (255,), blur=6, alpha=120); y += 52
     f = serif(o.get('size', 92), o.get('weight', 500), o.get('italic', False))
     for ln in lines_for(o['text'], f, o.get('maxw', 900)):
-        lw = d.textlength(ln, font=f); x = (W - lw) / 2
+        lw = d.textlength(ln, font=f); x = o.get('cx', W / 2) - lw / 2
         if o.get('sub'):
             cl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
             ImageDraw.Draw(cl).text((x, y), ln, font=f, fill=(20, 14, 10, 150), stroke_width=14, stroke_fill=(20, 14, 10, 150))
@@ -64,7 +64,7 @@ def title_png(o, path):
     if o.get('note'):
         fn = serif(o.get('note_size', 52), 500, True); y += 10
         for ln in lines_for(o['note'], fn, o.get('maxw', 900)):
-            lw = d.textlength(ln, font=fn); x = (W - lw) / 2
+            lw = d.textlength(ln, font=fn); x = o.get('cx', W / 2) - lw / 2
             cl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
             ImageDraw.Draw(cl).text((x, y), ln, font=fn, fill=(20, 14, 10, 140), stroke_width=12, stroke_fill=(20, 14, 10, 140))
             im.alpha_composite(cl.filter(ImageFilter.GaussianBlur(14)))
