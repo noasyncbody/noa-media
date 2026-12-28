@@ -1,0 +1,96 @@
+{
+ "xfade": 0.4,
+ "bpm": 68,
+ "seed": 191,
+ "key": 62,
+ "accents": [
+  0,
+  2,
+  4
+ ],
+ "iso": false,
+ "post": "hqdn3d=2.5:2:6:5,eq=brightness=-0.02:contrast=1.02,vignette=angle=PI/5",
+ "shots": [
+  {
+   "f": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "ss": 0.3,
+   "dur": 4.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "ss": 6.6,
+   "dur": 3.4
+  },
+  {
+   "type": "fact",
+   "f": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "bg": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "ss": 8.0,
+   "dur": 4.2,
+   "label": "Did you know",
+   "big": "Walk tall",
+   "big_size": 150,
+   "text": "Walking slumped made people feel less energetic. Walking tall raised their energy.",
+   "source": "Peper & Lin, Biofeedback, 2012"
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "ss": 11.0,
+   "dur": 3.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_2020_1.mov",
+   "ss": 17.9,
+   "dur": 2.7
+  }
+ ],
+ "ov": [
+  {
+   "shot": 0,
+   "label": "7 days of posture",
+   "text": "Day 1 \u00b7 Open the chest",
+   "note": "Kneel tall, lift the heart, breathe",
+   "y": 340,
+   "size": 70,
+   "weight": 600,
+   "sub": true,
+   "maxw": 380,
+   "note_size": 48,
+   "cx": 815
+  },
+  {
+   "shot": 1,
+   "text": "Reach up",
+   "note": "Long side body, soft shoulders",
+   "cx": 220,
+   "y": 340,
+   "size": 76,
+   "weight": 600,
+   "sub": true,
+   "maxw": 380,
+   "note_size": 52
+  },
+  {
+   "shot": 3,
+   "text": "Comfort, never strain",
+   "note": "Lift only as far as it feels good",
+   "y": 340,
+   "size": 76,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 52
+  },
+  {
+   "shot": 4,
+   "label": "Day 2 tomorrow",
+   "text": "First lesson free \u00b7 link in profile",
+   "y": 340,
+   "size": 60,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 52
+  }
+ ]
+}
