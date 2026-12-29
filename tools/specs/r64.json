@@ -1,0 +1,182 @@
+{
+ "xfade": 0.4,
+ "bpm": 66,
+ "seed": 201,
+ "key": 60,
+ "accents": [
+  0,
+  2,
+  4
+ ],
+ "music_under_voice": 0.12,
+ "iso": false,
+ "post": "hqdn3d=2.5:2:6:5,eq=brightness=-0.02:contrast=1.02,vignette=angle=PI/5",
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/f2c6fa8e-IMG_0578.mov",
+   "ss": 1.0,
+   "dur": 4.0,
+   "z": 1.35,
+   "cx": 0.42,
+   "cy": 0.62,
+   "vo": {
+    "f": "/home/claude/noa-media/footage/talk_1867.mp4",
+    "ss": 5.15,
+    "dur": 9.5,
+    "at": 0.3
+   }
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/f2c6fa8e-IMG_0578.mov",
+   "ss": 8.0,
+   "dur": 3.4,
+   "z": 1.35,
+   "cx": 0.42,
+   "cy": 0.62
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/2a5ff993-IMG_0577.mov",
+   "ss": 5.0,
+   "dur": 3.6,
+   "z": 1.35,
+   "cx": 0.42,
+   "cy": 0.62
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/2a5ff993-IMG_0577.mov",
+   "ss": 9.5,
+   "dur": 3.4,
+   "z": 1.35,
+   "cx": 0.42,
+   "cy": 0.62,
+   "vo": {
+    "f": "/home/claude/noa-media/footage/talk_1867.mp4",
+    "ss": 15.55,
+    "dur": 4.9,
+    "at": 0.2
+   }
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/f2c6fa8e-IMG_0578.mov",
+   "ss": 13.8,
+   "dur": 3.2,
+   "z": 1.35,
+   "cx": 0.42,
+   "cy": 0.62
+  }
+ ],
+ "ov": [
+  {
+   "shot": 0,
+   "label": "7 days of posture",
+   "text": "Day 2 \u00b7 Bridge",
+   "note": "A strong back line, from the floor up",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50
+  },
+  {
+   "shot": 1,
+   "text": "Hold and breathe",
+   "note": "Glutes work, lower back rests",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50
+  },
+  {
+   "shot": 2,
+   "text": "Arms up",
+   "note": "Long spine, open chest",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 420,
+   "note_size": 50,
+   "cx": 800
+  },
+  {
+   "shot": 3,
+   "text": "Your head rests too",
+   "note": "No boring reps, so the mind stays calm",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50
+  },
+  {
+   "shot": 4,
+   "label": "Day 3 on 1 January",
+   "text": "First lesson free \u00b7 link in profile",
+   "y": 340,
+   "size": 60,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50
+  },
+  {
+   "t0": 0.37,
+   "t1": 3.91,
+   "text": "The most difficult part in a workout",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 3.91,
+   "t1": 6.19,
+   "text": "is not a tired body.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 6.65,
+   "t1": 9.71,
+   "text": "It's a tired mentality.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 10.09,
+   "t1": 12.53,
+   "text": "Your head, your brain gets tired",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 12.53,
+   "t1": 14.85,
+   "text": "from all these boring reps.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  }
+ ]
+}
