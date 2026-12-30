@@ -1,0 +1,202 @@
+{
+ "xfade": 0.4,
+ "bpm": 70,
+ "seed": 207,
+ "key": 62,
+ "accents": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "music_under_voice": 0.12,
+ "iso": false,
+ "post": "hqdn3d=2.5:2:6:5,eq=brightness=-0.02:contrast=1.02,vignette=angle=PI/5",
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/0eeaf1d2-IMG_1886.mov",
+   "ss": 0.5,
+   "dur": 3.2,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.65
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1874.mov",
+   "ss": 9.0,
+   "dur": 3.0,
+   "z": 1.25,
+   "cx": 0.5,
+   "cy": 0.62
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1881.mov",
+   "ss": 5.0,
+   "dur": 3.0,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1885.mov",
+   "ss": 4.0,
+   "dur": 3.2,
+   "z": 1.25,
+   "cx": 0.45,
+   "cy": 0.62
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1877.mov",
+   "ss": 6.5,
+   "dur": 3.0,
+   "z": 1.1,
+   "cx": 0.5,
+   "cy": 0.55
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/036d1587-IMG_1883.mov",
+   "ss": 8.9,
+   "dur": 2.6,
+   "z": 1.2,
+   "cx": 0.45,
+   "cy": 0.62
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/a520110a-IMG_1857.mov",
+   "ss": 0.6,
+   "dur": 7.0,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "vo": {
+    "f": "/home/claude/noa-media/footage/talk_1857.mp4",
+    "ss": 0.6,
+    "dur": 6.9,
+    "at": 0
+   }
+  },
+  {
+   "f": "/mnt/user-data/uploads/IMG_1882.mov",
+   "ss": 1.2,
+   "dur": 3.2,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.62
+  }
+ ],
+ "ov": [
+  {
+   "shot": 0,
+   "text": "What's inside 40 classes",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Mat, ball and standing flow \u2014 one method",
+   "label": "NOA Sync Body Method"
+  },
+  {
+   "shot": 1,
+   "text": "1 \u00b7 Core on the ball",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Strong centre, the back stays supported"
+  },
+  {
+   "shot": 2,
+   "text": "2 \u00b7 Hips \u00b7 long lunge",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Opens the hips after a day of sitting"
+  },
+  {
+   "shot": 3,
+   "text": "3 \u00b7 Upper back \u00b7 open arm",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Chest opens, shoulders drop"
+  },
+  {
+   "shot": 4,
+   "text": "4 \u00b7 Spine \u00b7 roll down",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Vertebra by vertebra, the back lets go"
+  },
+  {
+   "shot": 5,
+   "text": "5 \u00b7 Legs & core \u00b7 slow lower",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Long legs, calm breath"
+  },
+  {
+   "shot": 7,
+   "text": "Full library \u00b7 40 classes",
+   "y": 340,
+   "size": 64,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "+ personal online sessions \u00b7 link in profile"
+  },
+  {
+   "t0": 15.7,
+   "t1": 19.45,
+   "text": "Hi, if you want to do a personal session online,",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 19.5,
+   "t1": 20.55,
+   "text": "just you and me,",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  },
+  {
+   "t0": 20.7,
+   "t1": 22.45,
+   "text": "and I will see every move.",
+   "y": 1400,
+   "size": 64,
+   "weight": 600,
+   "maxw": 920,
+   "fade": 0.12,
+   "sub": true
+  }
+ ]
+}
