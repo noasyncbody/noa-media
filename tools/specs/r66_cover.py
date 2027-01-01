@@ -2,7 +2,7 @@ import sys, numpy as np
 from PIL import Image, ImageOps, ImageDraw, ImageFilter
 sys.path.insert(0,'/home/claude/noa-media/tools'); import v3
 W,H=1080,1920
-ph=ImageOps.exif_transpose(Image.open('/mnt/user-data/uploads/48786985-image.jpg')).convert('RGB')
+ph=ImageOps.exif_transpose(Image.open('/home/claude/noa-media/footage/stills/IMG_0582_15.2.jpg')).convert('RGB')
 sc=max(W/ph.width,H/ph.height); ph=ph.resize((int(ph.width*sc)+1,int(ph.height*sc)+1),Image.LANCZOS)
 ox=int((ph.width-W)*float(sys.argv[1])); im=ph.crop((ox,0,ox+W,H))
 a=np.asarray(im).astype(np.float32); a=a*np.array([1.03,1.0,0.96])*0.97+4
