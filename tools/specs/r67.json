@@ -1,0 +1,136 @@
+{
+ "xfade": 0.4,
+ "bpm": 66,
+ "seed": 219,
+ "key": 57,
+ "accents": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "music_under_voice": 0.12,
+ "iso": false,
+ "post": "hqdn3d=2.5:2:6:5,eq=brightness=-0.02:contrast=1.02,vignette=angle=PI/5",
+ "shots": [
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/70c011c4-IMG_4515.mov",
+   "ss": 0.3,
+   "dur": 3.2,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/0bf3744f-IMG_4512.mov",
+   "ss": 0.8,
+   "dur": 3.4,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/96662606-IMG_4513.mov",
+   "ss": 1.0,
+   "dur": 3.0,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/82669c71-IMG_4510.mov",
+   "ss": 0.6,
+   "dur": 3.0,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/191dc787-IMG_4516.mov",
+   "ss": 0.5,
+   "dur": 3.6,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "f": "/mnt/user-data/attachments/f290a742-cf81-56a3-8718-9fd9fb7e623a/70c011c4-IMG_4515.mov",
+   "ss": 3.3,
+   "dur": 3.0,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  }
+ ],
+ "ov": [
+  {
+   "shot": 0,
+   "text": "Day 4 \u00b7 Sit tall",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Sit bones down, the crown of the head up",
+   "label": "7 days of posture"
+  },
+  {
+   "shot": 1,
+   "text": "Hands behind the head",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Elbows open wide, the chest lifts"
+  },
+  {
+   "shot": 2,
+   "text": "Soft neck, long spine",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "The head floats, the shoulders stay down"
+  },
+  {
+   "shot": 3,
+   "text": "Side reach",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Long waist on both sides"
+  },
+  {
+   "shot": 4,
+   "text": "Hands on the ribs \u00b7 breathe",
+   "y": 340,
+   "size": 72,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Ribs widen, the spine stays tall"
+  },
+  {
+   "shot": 5,
+   "text": "Posture is built in small daily moments",
+   "y": 340,
+   "size": 62,
+   "weight": 600,
+   "sub": true,
+   "maxw": 900,
+   "note_size": 50,
+   "note": "Day 5 tomorrow \u00b7 link in profile"
+  }
+ ]
+}
